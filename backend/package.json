@@ -1,0 +1,15 @@
+{
+  "name": "qing-si-ban-xue-backend",
+  "version": "1.0.0",
+  "description": "青思伴学 AI思政公益平台 - 后端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0"
+  }
+}
