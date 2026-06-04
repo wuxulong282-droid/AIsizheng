@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import StudyTabs from '../components/StudyTabs';
 import CourseCard from '../components/CourseCard';
 import Timeline from '../components/Timeline';
@@ -102,11 +103,29 @@ function ThoughtTeacher() {
               </div>
             </div>
 
-            {/* 时政互动 */}
+            {/* 时政思辨互动 - 新入口 */}
             <div>
               <h3 className="text-white font-bold mb-3 flex items-center gap-2">
                 <span>💭</span> 时政思辨互动
               </h3>
+              <Link to="/shishi"
+                className="block mb-3 p-4 rounded-xl border border-red-900/40 bg-gradient-to-br from-red-950/40 to-red-900/20 hover:from-red-950/60 hover:to-red-900/30 transition-all duration-300 group cursor-pointer">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="text-2xl">🎯</div>
+                  <div>
+                    <div className="text-white font-bold text-sm group-hover:text-red-300 transition-colors">十五五规划 · 全功能思辨互动</div>
+                    <div className="text-gray-400 text-xs mt-0.5">AI苏格拉底追问 · 云端辩论场 · 知识导读</div>
+                  </div>
+                  <div className="ml-auto text-red-400 text-xs px-3 py-1 rounded-full border border-red-800/40 group-hover:bg-red-900/30 transition-colors">
+                    全新上线 →
+                  </div>
+                </div>
+                <div className="flex gap-2 mt-2">
+                  <span className="text-xs px-2 py-0.5 rounded bg-red-900/20 text-red-300 border border-red-800/30">📖 一分钟读懂</span>
+                  <span className="text-xs px-2 py-0.5 rounded bg-red-900/20 text-red-300 border border-red-800/30">💡 AI追问</span>
+                  <span className="text-xs px-2 py-0.5 rounded bg-red-900/20 text-red-300 border border-red-800/30">🏛 云端辩论</span>
+                </div>
+              </Link>
               <div className="space-y-3">
                 {topics.map((topic, i) => (
                   <TopicCard key={i} {...topic} />

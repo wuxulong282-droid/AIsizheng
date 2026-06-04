@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import SceneBackground from './components/SceneBackground';
@@ -8,11 +9,14 @@ import RedTimeMachine from './pages/RedTimeMachine';
 import TreeHole from './pages/TreeHole';
 import EduWorkshop from './pages/EduWorkshop';
 import Dashboard from './pages/Dashboard';
+import ShishiDebate from './pages/ShishiDebate';
 import IdentitySelect, { clearIdentity } from './components/IdentitySelect';
 
 const STORAGE_KEY = 'aisizheng_identity';
 
 function App() {
+ const location = useLocation();
+ const isShishi = location.pathname === '/shishi';
  const [showOverlay, setShowOverlay] = useState(null);
 
  useEffect(() => {
@@ -37,6 +41,9 @@ function App() {
    setShowOverlay(true);
  };
 
+ // ShishiDebate renders fullscreen without identity overlay wrapper
+ if (isShishi) return <ShishiDebate />;
+
  if (showOverlay === null) {
    return (
      <div style={{
@@ -59,6 +66,7 @@ function App() {
          <Route path="/treehole" element={<TreeHole />} />
          <Route path="/eduworkshop" element={<EduWorkshop />} />
          <Route path="/dashboard" element={<Dashboard />} />
+         <Route path="/shishi" element={<ShishiDebate />} />
        </Routes>
      </div>
 

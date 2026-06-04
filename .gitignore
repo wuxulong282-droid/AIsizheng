@@ -1,8 +1,8 @@
 node_modules/
+build/
 .env
 .env.local
-.next/
-dist/
-.DS_Store
+backend/node_modules/
+backend/.env
 *.log
-build/
+COMMIT_MSG.txt
