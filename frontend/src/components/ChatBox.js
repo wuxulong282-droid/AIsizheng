@@ -83,7 +83,7 @@ function ChatBox({ agentId, placeholder, welcomeMsg, compact }) {
           <div key={i} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
             <div className={`max-w-[80%] rounded-2xl px-4 py-3 ${
               msg.role === 'user'
-                ? 'bg-red-600/30 border border-red-500/30 text-white'
+                ? 'bg-red-600/30 border border-red-500/30 text-gray-800'
                 : 'bg-white/5 border border-white/10 text-gray-200'
             }`}>
               <p className="text-sm leading-relaxed whitespace-pre-wrap">
@@ -125,14 +125,14 @@ function ChatBox({ agentId, placeholder, welcomeMsg, compact }) {
             onKeyDown={handleKeyDown}
             placeholder={placeholder || '输入你的问题...'}
             rows={1}
-            className="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm
+            className="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-gray-800 text-sm
                        placeholder-gray-500 outline-none resize-none
                        focus:border-red-500/50 focus:bg-white/10 transition-all"
           />
           <button
             onClick={handleSend}
             disabled={loading || !input.trim()}
-            className="px-5 py-3 rounded-xl text-white text-sm font-medium transition-all
+            className="px-5 py-3 rounded-xl text-gray-800 text-sm font-medium transition-all
                        disabled:opacity-30 disabled:cursor-not-allowed"
             style={{
               background: loading

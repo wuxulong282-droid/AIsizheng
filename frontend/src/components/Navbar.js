@@ -1,3 +1,4 @@
+import { useAuth } from '../context/AuthContext';
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 /* ========== 导航配置 ========== */
@@ -11,6 +12,7 @@ const navItems = [
 ];
 
 function Navbar({ onSwitchIdentity }) {
+  const {user} = useAuth();
   const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -20,6 +22,11 @@ function Navbar({ onSwitchIdentity }) {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  // 在函数内部，useLocation 之后添加
+  const hideNavbarPaths = ['/shishi']; // 如果需要隐藏其他页面也可以加进来
+  const shouldHide = hideNavbarPaths.includes(location.pathname) || location.pathname.startsWith('/course/');
+  if (shouldHide) return null;
 
   return (
     <nav
@@ -56,7 +63,7 @@ function Navbar({ onSwitchIdentity }) {
                   className={`px-3 py-2 rounded-lg text-sm transition-all duration-200 flex items-center gap-1.5 ${
                     isActive
                       ? 'bg-red-600/20 text-red-400 border border-red-500/30'
-                      : 'text-gray-400 hover:text-white hover:bg-white/5'
+                      : 'text-gray-700 hover:text-gray-800 hover:bg-white/5'
                   }`}
                 >
                   <span>{item.icon}</span>
@@ -65,12 +72,35 @@ function Navbar({ onSwitchIdentity }) {
               );
             })}
 
+            {/* 个人中心 / 登录按钮 */}
+            <div className="ml-2">
+              {user ? (
+                  <Link
+                      to="/profile"
+                      className="px-3 py-2 rounded-lg text-sm transition-all duration-200 flex items-center gap-1.5
+                 text-gray-700 hover:text-gray-800 hover:bg-white/5"
+                  >
+                    <span>👤</span>
+                    <span>{user.username}</span>
+                  </Link>
+              ) : (
+                  <Link
+                      to="/login"
+                      className="px-3 py-2 rounded-lg text-sm transition-all duration-200 flex items-center gap-1.5
+                 text-gray-700 hover:text-gray-800 hover:bg-white/5"
+                  >
+                    <span>🔑</span>
+                    <span>登录</span>
+                  </Link>
+              )}
+            </div>
+
             {/* 切换身份按钮 */}
             {onSwitchIdentity && (
               <button
                 onClick={onSwitchIdentity}
                 className="px-3 py-2 rounded-lg text-sm transition-all duration-200 flex items-center gap-1.5
-                           text-gray-400 hover:text-white hover:bg-white/5 ml-1"
+                           text-gray-700 hover:text-gray-800 hover:bg-white/5 ml-1"
                 title="切换身份"
               >
                 <span>🔄</span>
@@ -79,10 +109,22 @@ function Navbar({ onSwitchIdentity }) {
             )}
           </div>
 
+          {/* 管理员入口（仅管理员可见） */}
+          {user && user.role === 'admin' && (
+              <Link
+                  to="/admin/users"
+                  className="px-3 py-2 rounded-lg text-sm transition-all duration-200 flex items-center gap-1.5
+               text-yellow-400 hover:text-yellow-300 hover:bg-white/5 ml-1"
+              >
+                <span>⚙️</span>
+                <span>管理</span>
+              </Link>
+          )}
+
           {/* 移动端菜单按钮 */}
           <div className="flex items-center gap-1 md:hidden">
             <button
-              className="text-gray-400 hover:text-white p-2"
+              className="text-gray-700 hover:text-gray-800 p-2"
               onClick={() => setMobileOpen(!mobileOpen)}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -110,7 +152,7 @@ function Navbar({ onSwitchIdentity }) {
                     className={`px-3 py-3 rounded-lg text-sm transition-all flex items-center gap-2 ${
                       isActive
                         ? 'bg-red-600/20 text-red-400 border border-red-500/30'
-                        : 'text-gray-400 hover:text-white hover:bg-white/5'
+                        : 'text-gray-700 hover:text-gray-800 hover:bg-white/5'
                     }`}
                   >
                     <span>{item.icon}</span>
@@ -123,7 +165,7 @@ function Navbar({ onSwitchIdentity }) {
             {onSwitchIdentity && (
               <button
                 onClick={onSwitchIdentity}
-                className="ml-2 p-2 text-xs text-white/40 hover:text-white/80 transition-colors"
+                className="ml-2 p-2 text-xs text-gray-800/40 hover:text-gray-800/80 transition-colors"
                 title="切换身份"
               >
                 🔄

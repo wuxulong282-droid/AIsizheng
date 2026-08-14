@@ -9,7 +9,7 @@ function TopicCard({ icon, title, desc, aiReply }) {
       <div className="flex items-start gap-3">
         <span className="text-2xl shrink-0">{icon}</span>
         <div className="flex-1">
-          <h4 className="text-white text-sm font-bold mb-1">{title}</h4>
+          <h4 className="text-gray-800 text-sm font-bold mb-1">{title}</h4>
           <p className="text-gray-500 text-xs mb-3">{desc}</p>
           <button
             onClick={() => setShowReply(!showReply)}

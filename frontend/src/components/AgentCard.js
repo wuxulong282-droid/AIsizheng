@@ -17,7 +17,7 @@ function AgentCard({ icon, title, desc, path, color, tags }) {
             {icon}
           </div>
           <div className="flex-1 min-w-0">
-            <h3 className="text-white font-bold text-lg mb-2 group-hover:text-red-400 transition-colors">
+            <h3 className="text-gray-800 font-bold text-lg mb-2 group-hover:text-red-400 transition-colors">
               {title}
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-3">{desc}</p>

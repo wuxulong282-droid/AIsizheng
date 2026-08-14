@@ -6,7 +6,7 @@ function TemplateCard({ icon, title, content, color }) {
     <div className="glass-card p-4 hover:border-blue-500/30 transition-all">
       <div className="flex items-center gap-2 mb-2">
         <span className="text-lg">{icon}</span>
-        <h4 className="text-white text-xs font-bold">{title}</h4>
+        <h4 className="text-gray-800 text-xs font-bold">{title}</h4>
       </div>
       <div className="space-y-1.5">
         {content.map((item, i) => (

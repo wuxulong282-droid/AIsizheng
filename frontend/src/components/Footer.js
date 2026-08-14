@@ -21,7 +21,7 @@ function Footer() {
             </p>
           </div>
           <div>
-            <h3 className="text-white font-medium mb-4">快速链接</h3>
+            <h3 className="text-gray-800 font-medium mb-4">快速链接</h3>
             <div className="space-y-2 text-sm text-gray-400">
               <p>思政小老师</p>
               <p>红色时光机</p>
@@ -30,7 +30,7 @@ function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="text-white font-medium mb-4">关于我们</h3>
+            <h3 className="text-gray-800 font-medium mb-4">关于我们</h3>
             <div className="space-y-2 text-sm text-gray-400">
               <p>互联网+创新创业大赛</p>
               <p>AI赋能思政教育</p>

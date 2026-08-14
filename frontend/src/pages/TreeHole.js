@@ -139,7 +139,7 @@ function TreeHole() {
           <div className="lg:col-span-2 space-y-6">
             {/* 情绪选择 */}
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>💚</span> 你今天心情怎么样？
               </h3>
               <div className="grid grid-cols-3 md:grid-cols-6 gap-2">
@@ -162,7 +162,7 @@ function TreeHole() {
 
             {/* 心理成长知识库 */}
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>📖</span> 心理成长知识库
                 <span className="text-xs text-gray-500 font-normal">· {stage.title}</span>
               </h3>
@@ -175,7 +175,7 @@ function TreeHole() {
 
             {/* AI成长建议 */}
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>💡</span> AI成长建议
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -184,7 +184,7 @@ function TreeHole() {
                     <div className="flex items-start gap-2">
                       <span className="text-lg shrink-0">{item.icon}</span>
                       <div>
-                        <h4 className="text-white text-xs font-bold mb-1">{item.title}</h4>
+                        <h4 className="text-gray-800 text-xs font-bold mb-1">{item.title}</h4>
                         <p className="text-xs text-gray-400 leading-relaxed">{item.content}</p>
                       </div>
                     </div>
@@ -214,7 +214,7 @@ function TreeHole() {
 
             {/* 本周建议 */}
             <div className="glass-card p-4">
-              <h4 className="text-white text-sm font-bold mb-3 flex items-center gap-2">
+              <h4 className="text-gray-800 text-sm font-bold mb-3 flex items-center gap-2">
                 <span>🌟</span> 本周成长小目标
               </h4>
               <div className="space-y-2">
@@ -235,7 +235,7 @@ function TreeHole() {
 
         {/* ====== ChatBox ====== */}
         <div className="mt-6">
-          <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+          <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
             <span>🤖</span> 和小树洞聊天
           </h3>
           <ChatBox

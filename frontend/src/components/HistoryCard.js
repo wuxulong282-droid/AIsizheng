@@ -28,7 +28,7 @@ function HistoryCard({ event }) {
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
             <span className="text-lg">{event.icon}</span>
-            <h4 className="text-white text-sm font-bold">{event.title}</h4>
+            <h4 className="text-gray-800 text-sm font-bold">{event.title}</h4>
           </div>
           <p className="text-xs text-gray-400 leading-relaxed">
             {expanded ? event.detail : event.brief}

@@ -174,7 +174,7 @@ function Home() {
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               to="/teacher"
-              className="px-8 py-3 rounded-xl text-white font-medium text-base
+              className="px-8 py-3 rounded-xl text-gray-800 font-medium text-base
                          bg-gradient-to-r from-red-600 to-red-800
                          hover:from-red-500 hover:to-red-700
                          transition-all shadow-lg shadow-red-600/25 animate-glow"
@@ -200,7 +200,7 @@ function Home() {
       {/* ====== 四大智能体 ====== */}
       <section ref={agentsRef} className="max-w-7xl mx-auto px-4 py-10">
         <div className={`text-center mb-8 ${agentsRef.current ? 'visible' : ''}`}>
-          <h2 className="text-3xl font-bold text-white mb-4">四大 AI 智能体</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-4">四大 AI 智能体</h2>
           <p className="text-gray-500 mb-6">多智能体协同，全方位服务思政教育</p>
           {/* 配图：单张放大，从左到右轮播 */}
           <Carousel images={['agent-1', 'agent-2', 'agent-3', 'agent-4']} />
@@ -217,7 +217,7 @@ function Home() {
       {/* ====== 数据统计 ====== */}
       <section ref={statsRef} className="max-w-7xl mx-auto px-4 py-10">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-white mb-4">平台数据</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-4">平台数据</h2>
           <p className="text-gray-500">用数据见证思政教育的AI力量</p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
@@ -231,7 +231,7 @@ function Home() {
           ].map((item, i) => (
             <div key={i} className="glass-card p-5 text-center scan-line">
               <div className="text-2xl mb-2">{item.icon}</div>
-              <div className="text-2xl md:text-3xl font-bold text-white mb-1 count-animate">
+              <div className="text-2xl md:text-3xl font-bold text-gray-800 mb-1 count-animate">
                 {typeof item.value === 'number' ? item.value.toLocaleString() : item.value}
               </div>
               <div className="text-xs text-gray-500">{item.label}</div>
@@ -243,7 +243,7 @@ function Home() {
       {/* ====== 创新范式 ====== */}
       <section ref={featuresRef} className="max-w-7xl mx-auto px-4 py-10">
         <div className="text-center">
-          <h2 className="text-3xl font-bold text-white mb-2">创新范式</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-2">创新范式</h2>
           <p className="text-gray-500 mb-4">AI+思政教育+成长陪伴+公益实践</p>
           <div className="max-w-4xl mx-auto">
             <div className="glass-card p-6">

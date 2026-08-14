@@ -7,7 +7,7 @@ function getBgConfig(pathname) {
     case '/':
       return {
         id: 'home',
-        particles: { count: 40, color: 'rgba(220,38,38,0.25)', size: [2, 5] },
+        particles: { count: 40, color: 'rgba(220,38,38,0.1)', size: [2, 5] },
         grid: true,
         glowColor: 'rgba(220,38,38,0.08)',
         mountainLines: true,
@@ -230,12 +230,12 @@ function SceneBackground() {
   // 根据路由生成渐变背景
   const getGradient = () => {
     const path = location.pathname;
-    if (path === '/') return 'linear-gradient(180deg, #1a0505 0%, #2d0808 60%, #1a0505 100%)';
-    if (path === '/teacher') return 'linear-gradient(180deg, #0d0303 0%, #1f0606 60%, #0d0303 100%)';
-    if (path === '/redtime') return 'linear-gradient(180deg, #120a0a 0%, #1a0e08 35%, #100a0e 100%)';
-    if (path === '/treehole') return 'linear-gradient(180deg, #0a1210 0%, #0e1a14 35%, #0a0f14 100%)';
-    if (path === '/eduworkshop') return 'linear-gradient(180deg, #0c0a16 0%, #120e20 40%, #0e0820 100%)';
-    return 'linear-gradient(180deg, #0a0a0f, #0f0a12)';
+    if (path === '/') return 'linear-gradient(180deg, #f5c6c6 0%, #e8b8b8 100%)';          // 首页：暖红加深
+    if (path === '/teacher') return 'linear-gradient(180deg, #f5c6c6 0%, #e8b8b8 100%)';   // Teacher：浅红加深
+    if (path === '/redtime') return 'linear-gradient(180deg, #ffecb3 0%, #ffcc80 100%)';   // 红色时光机：金黄加深
+    if (path === '/treehole') return 'linear-gradient(180deg, #c8e6c9 0%, #81c784 100%)';  // 树洞：翠绿加深
+    if (path === '/eduworkshop') return 'linear-gradient(180deg, #e1bee7 0%, #b39ddb 100%)'; // 双线益学坊：淡紫加深
+    return 'linear-gradient(180deg, #f5c6c6 0%, #e8b8b8 100%)';                            // 默认浅红
   };
 
   return (

@@ -28,7 +28,7 @@ function WorkflowSteps({ steps, onComplete }) {
     <div className="glass-card p-4">
       <div className="flex items-center gap-2 mb-3">
         <span className="text-lg">⚙️</span>
-        <h4 className="text-white text-sm font-bold">AI 工作流</h4>
+        <h4 className="text-gray-800 text-sm font-bold">AI 工作流</h4>
         <span className="text-xs text-gray-500 ml-auto">
           {currentStep >= steps.length ? '已完成' : `${currentStep + 1}/${steps.length}`}
         </span>

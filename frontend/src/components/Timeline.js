@@ -22,7 +22,7 @@ function Timeline({ items, color }) {
             {/* 卡片 */}
             <div className={`glass-card p-3 ${item.active ? 'border-red-500/20' : ''}`}>
               <div className="flex items-center justify-between mb-1">
-                <span className={`text-sm font-bold ${item.active ? 'text-red-400' : 'text-white'}`}>
+                <span className={`text-sm font-bold ${item.active ? 'text-red-400' : 'text-gray-800'}`}>
                   {item.title}
                 </span>
                 {item.badge && (

@@ -119,7 +119,7 @@ function EduWorkshop() {
             {/* 工作流 */}
             {!workflowDone ? (
               <div>
-                <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+                <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                   <span>⚙️</span> AI 智能生成
                 </h3>
                 <WorkflowSteps steps={workflowSteps} onComplete={handleWorkflowComplete} />
@@ -139,7 +139,7 @@ function EduWorkshop() {
               <>
                 <div className="glass-card p-4 bg-gradient-to-br from-blue-900/20 to-blue-800/10 border-blue-500/20">
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-white font-bold flex items-center gap-2">
+                    <h3 className="text-gray-800 font-bold flex items-center gap-2">
                       <span>📖</span> 社会主义核心价值观 · 主题教案
                     </h3>
                     <span className="text-xs px-2 py-1 rounded-full bg-blue-600/20 text-blue-400 border border-blue-500/30">
@@ -182,7 +182,7 @@ function EduWorkshop() {
           {/* ====== 右侧：案例区 ====== */}
           <div className="space-y-6">
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>💡</span> 实践案例库
               </h3>
               <div className="space-y-3">
@@ -211,7 +211,7 @@ function EduWorkshop() {
 
             {/* 数据统计 */}
             <div className="glass-card p-4">
-              <h4 className="text-white text-sm font-bold mb-3">📊 平台数据</h4>
+              <h4 className="text-gray-800 text-sm font-bold mb-3">📊 平台数据</h4>
               <div className="space-y-2">
                 {[
                   { label: '已生成教案', value: '1,286 份', color: '#ef4444' },
@@ -231,7 +231,7 @@ function EduWorkshop() {
 
         {/* ====== ChatBox ====== */}
         <div className="mt-6">
-          <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+          <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
             <span>🤖</span> AI课程助手
           </h3>
           <ChatBox

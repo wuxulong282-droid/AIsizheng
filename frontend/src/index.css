@@ -11,26 +11,28 @@
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Inter', sans-serif;
-  color: #fff;
+  color: #333; /* 深灰色文字，易于阅读 */
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #fff5f5 0%, #fffaf0 100%); /* 暖白到浅米色 */
 }
 
 /* ========== 毛玻璃卡片 v2 ========== */
 .glass-card {
-  background: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.4); /* 从0.85改为0.4，更透明 */
+  backdrop-filter: blur(20px);           /* 加大模糊半径，增强玻璃感 */
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(220, 38, 38, 0.15);
   border-radius: 16px;
   transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  color: #333;
 }
 
 .glass-card:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.12);
-  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.25), 0 0 30px rgba(220, 38, 38, 0.08);
+  background: rgba(255, 255, 255, 0.65); /* hover时稍微亮一点 */
+  border-color: rgba(220, 38, 38, 0.3);
+  box-shadow: 0 8px 40px rgba(220, 38, 38, 0.1), 0 0 30px rgba(220, 38, 38, 0.05);
   transform: translateY(-3px);
 }
 
@@ -243,22 +245,24 @@ body {
 
 /* ========== 数据大屏卡片风格 ========== */
 .stats-card {
-  background: linear-gradient(135deg, rgba(220, 38, 38, 0.05), rgba(0, 0, 0, 0.3));
+  background: linear-gradient(135deg, rgba(255, 240, 235, 0.4), rgba(255, 225, 210, 0.4));
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.2);
   border-radius: 12px;
   padding: 20px;
   transition: all 0.3s ease;
+  color: #333;
 }
+
 .stats-card:hover {
-  border-color: rgba(220, 38, 38, 0.25);
-  box-shadow: 0 0 30px rgba(220, 38, 38, 0.08);
+  border-color: rgba(220, 38, 38, 0.4);
+  box-shadow: 0 0 30px rgba(220, 38, 38, 0.1);
 }
 .stats-card .value {
   font-size: 1.75rem;
   font-weight: 700;
-  background: linear-gradient(135deg, #fca5a5, #ef4444);
+  background: linear-gradient(135deg, #c62828, #e53935);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -279,3 +283,13 @@ body {
   pointer-events: none;
   z-index: 0;
 }
+
+/* 强制允许 body 滚动，并清除默认边距 */
+/*
+body {
+  overflow-y: auto !important;
+  margin: 0 !important;
+}
+html {
+  overflow-y: auto !important;
+}*/

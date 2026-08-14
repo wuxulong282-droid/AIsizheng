@@ -4,7 +4,7 @@ import React from 'react';
 function CompareCard({ title, before, after, unit }) {
   return (
     <div className="glass-card p-4">
-      <h4 className="text-white text-sm font-bold mb-3 text-center">{title}</h4>
+      <h4 className="text-gray-800 text-sm font-bold mb-3 text-center">{title}</h4>
       <div className="flex items-center gap-3">
         {/* 改革前 */}
         <div className="flex-1 text-center p-3 rounded-lg bg-white/5">

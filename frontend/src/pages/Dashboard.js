@@ -71,7 +71,7 @@ function Dashboard() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           {/* 折线图：近7天用户活跃趋势 */}
           <div className="glass-card p-6">
-            <h3 className="text-white font-bold mb-4">📈 近7天用户活跃趋势</h3>
+            <h3 className="text-gray-800 font-bold mb-4">📈 近7天用户活跃趋势</h3>
             <ResponsiveContainer width="100%" height={200}>
               <LineChart data={activityData}>
                 <XAxis dataKey="day" stroke="#9ca3af" fontSize={12} />
@@ -98,7 +98,7 @@ function Dashboard() {
 
           {/* 柱状图：各模块使用频次对比 */}
           <div className="glass-card p-6">
-            <h3 className="text-white font-bold mb-4">📊 各模块使用频次对比</h3>
+            <h3 className="text-gray-800 font-bold mb-4">📊 各模块使用频次对比</h3>
             <ResponsiveContainer width="100%" height={200}>
               <BarChart data={moduleUsageData}>
                 <XAxis dataKey="name" stroke="#9ca3af" fontSize={10} />
@@ -120,7 +120,7 @@ function Dashboard() {
         {/* 服务覆盖区域 */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="glass-card p-6">
-            <h3 className="text-white font-bold mb-4">🏫 服务覆盖</h3>
+            <h3 className="text-gray-800 font-bold mb-4">🏫 服务覆盖</h3>
             <div className="grid grid-cols-2 gap-4">
               {[
                 { label: '合作学校', value: '36 所', icon: '🏫' },
@@ -130,7 +130,7 @@ function Dashboard() {
               ].map((item, i) => (
                 <div key={i} className="bg-white/5 rounded-xl p-4 text-center">
                   <div className="text-2xl mb-2">{item.icon}</div>
-                  <div className="text-xl font-bold text-white mb-1">{item.value}</div>
+                  <div className="text-xl font-bold text-gray-800 mb-1">{item.value}</div>
                   <div className="text-xs text-gray-500">{item.label}</div>
                 </div>
               ))}
@@ -139,7 +139,7 @@ function Dashboard() {
 
           {/* 情绪预警统计 */}
           <div className="glass-card p-6">
-            <h3 className="text-white font-bold mb-4">💚 情绪健康守护</h3>
+            <h3 className="text-gray-800 font-bold mb-4">💚 情绪健康守护</h3>
             <div className="space-y-3">
               {[
                 { label: '本月情绪咨询', value: 386, color: '#10b981' },

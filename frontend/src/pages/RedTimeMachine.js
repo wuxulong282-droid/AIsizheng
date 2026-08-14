@@ -96,7 +96,7 @@ function RedTimeMachine() {
           {/* ====== 左侧：历史事件列表 ====== */}
           <div className="lg:col-span-2 space-y-6">
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>📜</span> 历史事件
                 <span className="text-xs text-gray-500 font-normal">共 {events.length} 个事件</span>
               </h3>
@@ -109,7 +109,7 @@ function RedTimeMachine() {
 
             {/* 互动问答 */}
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>💬</span> 历史互动问答
               </h3>
               <div className="space-y-3">
@@ -123,7 +123,7 @@ function RedTimeMachine() {
           {/* ====== 右侧：时代对比 ====== */}
           <div className="space-y-6">
             <div>
-              <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+              <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
                 <span>📊</span> 时代发展对比
               </h3>
               <div className="space-y-3">
@@ -135,7 +135,7 @@ function RedTimeMachine() {
 
             {/* 关键数据 */}
             <div className="glass-card p-4">
-              <h4 className="text-white text-sm font-bold mb-3">📈 关键数据</h4>
+              <h4 className="text-gray-800 text-sm font-bold mb-3">📈 关键数据</h4>
               <div className="space-y-3">
                 {compareData.slice(4).map((item, i) => (
                   <div key={i} className="flex items-center justify-between">
@@ -162,7 +162,7 @@ function RedTimeMachine() {
 
         {/* ====== ChatBox ====== */}
         <div className="mt-6">
-          <h3 className="text-white font-bold mb-3 flex items-center gap-2">
+          <h3 className="text-gray-800 font-bold mb-3 flex items-center gap-2">
             <span>🤖</span> AI历史讲解助手
           </h3>
           <ChatBox

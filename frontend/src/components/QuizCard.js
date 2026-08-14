@@ -41,7 +41,7 @@ function QuizCard({ title, icon, questions }) {
       <div className="glass-card p-4">
         <div className="text-center">
           <div className="text-3xl mb-2">{icon}</div>
-          <h4 className="text-white text-sm font-bold mb-1">{title}</h4>
+          <h4 className="text-gray-800 text-sm font-bold mb-1">{title}</h4>
           <div className="my-3">
             <div className="text-2xl font-bold" style={{ color: result.color }}>{result.level}</div>
             <p className="text-xs text-gray-400 mt-1">{result.desc}</p>
@@ -62,23 +62,23 @@ function QuizCard({ title, icon, questions }) {
     <div className="glass-card p-4">
       <div className="flex items-center gap-2 mb-3">
         <span className="text-lg">{icon}</span>
-        <h4 className="text-white text-sm font-bold">{title}</h4>
+        <h4 className="text-gray-800 text-sm font-bold">{title}</h4>
         <span className="text-xs text-gray-500 ml-auto">{current + 1}/{questions.length}</span>
       </div>
 
-      <p className="text-white text-sm mb-3">{questions[current]?.text}</p>
+      <p className="text-gray-800 text-sm mb-3">{questions[current]?.text}</p>
 
       <div className="space-y-2">
         {questions[current]?.options.map((opt, i) => (
-          <button
-            key={i}
-            onClick={() => handleAnswer(current, opt.value)}
-            className="w-full text-left text-xs px-3 py-2 rounded-lg bg-white/5 border border-white/10
-                       hover:bg-green-600/20 hover:border-green-500/30 text-gray-300
-                       hover:text-white transition-all"
-          >
-            {opt.label}
-          </button>
+            <button
+                key={i}
+                onClick={() => handleAnswer(current, opt.value)}
+                className="w-full text-left text-xs px-3 py-2 rounded-lg bg-white/5 border border-white/10
+             hover:bg-green-600/20 hover:border-green-500/30 text-gray-700
+             hover:text-gray-900 transition-all"
+            >
+              {opt.label}
+            </button>
         ))}
       </div>
     </div>

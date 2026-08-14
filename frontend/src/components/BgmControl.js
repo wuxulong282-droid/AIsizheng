@@ -66,3 +66,4 @@ function BgmControl() {
 }
 
 export default BgmControl;
+export { getAudio };
