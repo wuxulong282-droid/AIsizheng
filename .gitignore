@@ -25,3 +25,7 @@ update_*.js
 gen_*.js
 set_*.js
 commit_root.js
+
+# 根目录临时HTML副本
+shishi-enhanced (1).html
+启动.bat
