@@ -6,3 +6,22 @@ backend/node_modules/
 backend/.env
 *.log
 COMMIT_MSG.txt
+
+# 数据库文件（运行时生成，不入库）
+*.db
+
+# 大视频文件
+frontend/public/video/*.mp4
+
+# 本地启动/快捷方式脚本
+*.bat
+*.lnk
+*.vbs
+
+# 本地辅助脚本
+create_*.js
+fix_*.js
+update_*.js
+gen_*.js
+set_*.js
+commit_root.js
